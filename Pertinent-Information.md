@@ -9,7 +9,7 @@
 |Sl.No.|Components or Parts used|Mechanism/working Principle Identified|Links|
 |------|------------------------|---------------------------------------|-----|
 |1.|Electronics Mechanical|     |    |
-|2.|Arduino mega|Arduino is an open source microcontroller which can be programmed and control the device. |www.forum.arduino.cc|  
+|2.|Arduino mega|Arduino is an open source microcontroller which can be programmed and control the device. |http://www.aurdino.cc/en/guide/introduction|  
 |3.|DC motor |electrical machine which converts electrical energy into mechanical energy Chassis of movement.|www.electronics-tutorials.com|
 |4.|Stepper motors|Motors with a special arrangement of coils that allows you to turn a fraction of a degree by sending a pulses to the motor.|www.freetronics.com|
 |5.|Stepper motor driver ULN2003|to drive high current loads using digital logic circuits like arduino|www.theengineeringprojects.com|
