@@ -13,7 +13,7 @@ _Lizards, snakes, spiders which live in arid sandy areas protect themselves from
 |5. What should be the weight of the bot?|The bot shouldn't weigh more than 2 kilograms.|Constraint|
 |6. What should serve as a pointer for the bot to start concealing itself in sand?|Any obstacle that the bot detects.|Function|
 |7. If no obstacle is detected, what is the bot expected to do?|If no obstacle is detected, the bot should keep moving forward.|Function|
-|8. Should there be any indicators to signal that the bot has begun concealing itself in sand?| No, there should be no indicators.|Function|
+|8. Should there be any indicators to signal that the bot has begun concealing itself in sand?| No, there should be no indicators.|Objective|
 |9. How should the the bot be powered?|The bot should be powered by a rechargeable battery|Objective|
 |10. What other features would you like to see in the bot?|It should have a handle so it can easily be taken out of sand|Objective|
 |11.For how long should the bot try to conceal itself in sand?|Not more than 5 seconds.|Constraint|
@@ -31,11 +31,24 @@ _Lizards, snakes, spiders which live in arid sandy areas protect themselves from
 |1.|Semi-automated|
 |2.|Battery-powered & rechargeable|
 |3.| Include a handle|
+|4.|No indicators necessary|
+
+### Problem Definition v1.1: design a land-dwelling bot that is semi-automated, battery-powered, which must include a handle so that it can easily be lifted.
 
 ## 1.4 Identifying Constraints
 |Serial No.|Constraint|
 |----------|----------|
-|1.|
+|1.|Cost should be lesser than ₹3000|
+|2.|Weigh less than 2 kilograms|
+|3.|Shouldn't be more than 50 centimeters in length|
 
+### Problem Definition v1.2: Design a land-dwelling bot that is semi-automated, battery-powered, which must include a handle so that it can easily be lifted. The machine should neither weigh more than 2 kgs, nor be more than 50 cm in length. The total cost required to make the said bot must not exceed ₹3000.
 
+## 1.5 Identifying Functions
+|Serial No.|Function|
+|----------|--------|
+|1.|Be able to move|
+|2.|Be able to conceal itself in sand|
+
+### Problem Definition v1.3: Design a land-dwelling bot that is able to move certain distance, and upon detection of an obstacle, be able to conceal itself in sand. It must be semi-automated and battery-powered, and include a handle so that it can easily be lifted. The machine should neither weigh more than 2 kgs, nor be more than 50 cm in length. The total cost required to make the said bot must not exceed ₹3000.
 
