@@ -51,5 +51,5 @@ _Problem Definition v1.2: Design a land-dwelling bot that is semi-automated, bat
 |1.|Be able to move|
 |2.|Be able to conceal itself in sand|
 
-_Problem Definition v1.3: Design a land-dwelling bot that is able to move certain distance, and upon detection of an obstacle, be able to conceal itself in sand. It must be semi-automated and battery-powered, and include a handle so that it can easily be lifted. The bot should neither weigh more than 2 kgs, nor be more than 50 cm in length. The total cost required to make the said bot must not exceed ₹3000.Resemblance to any reptile is inconsequential. _
+_Problem Definition v1.3: Design a land-dwelling bot that is able to move certain distance, and upon detection of an obstacle, be able to conceal itself in sand. It must be semi-automated and battery-powered, and include a handle so that it can easily be lifted. The bot should neither weigh more than 2 kgs, nor be more than 50 cm in length. The total cost required to make the said bot must not exceed ₹3000.Resemblance to any reptile is inconsequential._
 
