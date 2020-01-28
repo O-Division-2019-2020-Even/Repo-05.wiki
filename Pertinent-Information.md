@@ -33,5 +33,11 @@
 ## 3. Stepper motor
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1lsZgdYwvlqPp6tHFxxPh5up_BtZiGRfm8BJMkbYthg6s5H0ZSw&s)
 
-##  4. 
+## 4. 2 Channel Relay Module 
+![](https://images-na.ssl-images-amazon.com/images/I/71kDq6SdkQL._SX425_.jpg)
 
+## 5. potentiometer
+![](https://images-na.ssl-images-amazon.com/images/I/31g3QjihlxL.jpg)
+
+### These  are the basic components required..
+  
