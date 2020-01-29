@@ -1,14 +1,11 @@
 # ENGINEERING EXPLORATION
 
-## 'O' Dvision
-
-## Team 05
-
-## **LAND DWELLING**
+## Team 5, 'O' Division
+## Land Dwelling Bot
 
 ### Designers:
 
-### 1. Vikram
-### 2. Namrata
-### 3. Manavi
-### 4. Asif
+_1. Vikram_
+_2. Namrata_
+_3. Manavi_
+_4. Asif_
