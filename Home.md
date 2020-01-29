@@ -1,4 +1,4 @@
-# ENGINEERING EXPLORATION
+# Engineering Exploration
 
 ## Team 5, 'O' Division
 ## Land Dwelling Bot
