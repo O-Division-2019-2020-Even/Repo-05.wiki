@@ -3,9 +3,9 @@
 ## Team 5, 'O' Division
 ## Land Dwelling Bot
 
-### Designers:
+## Designers:
 
-_1. Vikram_
-_2. Namrata_
-_3. Manavi_
-_4. Asif_
+###_1. Vikram_
+###_2. Namrata_
+###_3. Manavi_
+###_4. Asif_
