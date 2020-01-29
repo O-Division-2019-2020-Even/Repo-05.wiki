@@ -26,4 +26,4 @@ Deserts are characterized by their rainfall—or rather, their lack of it. Most 
 ## Dc Motor
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkV37o_muw1n0EGW_r0p2z_uvNAu9PuwpAKJbe9fVEmJQXikIfOA&s)
 ## Ir sensor
-![](https://5.imimg.com/data5/PH/XF/MY-45321773/ir-sensor-module-for-arduino-2f-rasberry-pi-500x500.jpg)
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS98Q8NBf5_ageLKeGE1iW36BfBNpRqFfp1AEDq7KAidKxpLcSm&s)
