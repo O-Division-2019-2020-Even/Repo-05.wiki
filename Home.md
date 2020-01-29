@@ -5,7 +5,7 @@
 
 ## Designers:
 
-###_1. Vikram_
-###_2. Namrata_
-###_3. Manavi_
-###_4. Asif_
+###Vikram
+###Namrata
+###Manavi
+###Asif
