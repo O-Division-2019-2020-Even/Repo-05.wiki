@@ -46,9 +46,14 @@
 
 ## Sticky bot
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/f/fa/Stickybot.jpg/450px-Stickybot.jpg)
+### Stickybot is an embodiment of our hypotheses about the requirements for mobility on vertical surfaces using dry adhesion. The main point is that we need controllable adhesion. 
 
 ## Hexapedal Bot
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Rhex.jpg/450px-Rhex.jpg)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Rhex.jpg/450px-Rhex.jpg) 
+###  characteristics of cockroaches   team, including the speed and stability with which they can negotiate rough terrain.“They run over obstacles without slowing down knocked off course, and they do this mainlyby virtue “It’s hard to damage a cockroach.”  a robot from the Sprawl family. Accurate sensors toachieve rapid locomotion. In contrast, Sprawl robot on a tuned, resonant mechanical system.”The system’s six legs move in an alternating-tripod gait in a “sprawled” design that mimics the cockroach’s biological structure and both supportsthe robot and allows it to move fast.
 
 ## Bee bot
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLt7FNY0PlTaR1a3SP3Ilc__WxqVQpnfknOEa2fhfpT0rvTaSn7g&s)
+
+## Tabbot
+![](http://csnblog.specs-lab.com/wp-content/uploads/2016/01/spider-inspired-robot-300x232.png)
