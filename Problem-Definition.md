@@ -13,12 +13,11 @@ _Lizards, snakes, spiders which live in arid sandy areas protect themselves from
 |5. What should be the weight of the bot?|The bot shouldn't weigh more than 2 kilograms.|Constraint|
 |6. Should the bot be able to detect obstacles?|Yes, the bot should be able to detect obstacles well in advance.|Function|
 |7. What is expected of the bot if it were to encounter an obstacle?|As soon as an obstacle is detected, the bot should immediately stop all movement.|Objective|
-|8. If no obstacle is detected, what is the bot expected to do?|If no obstacle is detected, the bot should keep moving forward.|Function|
-|9. Should there be any indicators to signal an obstacle was detected?| Yes, there should be an indicator of sorts to convey that the bot stopped moving due to the presence of an obstacle.|Objective|
-|10. How should the the bot be powered?|The bot should be powered by a rechargeable battery.|Objective|
-|11. What other features would you like to see in the bot?|It should have a handle so it can easily be taken out of sand.|Objective|
-|12. What reptile must the bot mimic?|Insignificant.|Objective|
-|13. How should the bot be controlled?|The bot should be operated wirelessly.|Objective|
+|8. Should there be any indicators to signal an obstacle was detected?| Yes, there should be an indicator of sorts to convey that the bot stopped moving due to the presence of an obstacle.|Objective|
+|9. How should the the bot be powered?|The bot should be powered by a rechargeable battery.|Objective|
+|10. What other features would you like to see in the bot?|It should have a handle so it can easily be taken out of sand.|Objective|
+|11. Should the bot have any semblance to a reptile?|Yes, it is preferred that it appears as a reptile.|Objective|
+|12. How should the bot be controlled?|The bot should be operated wirelessly.|Objective|
 
 ## 1.2 Observations & Requirements
 |Observation|Requirements|
@@ -34,6 +33,7 @@ _Lizards, snakes, spiders which live in arid sandy areas protect themselves from
 |2.|Battery-powered & rechargeable|
 |3.|Include a handle|
 |4.|Wireless modus operandi|
+|5.|Should resemble a reptile|
 
 _Problem Definition v1.1: design a land-dwelling bot that is semi-automated, battery-powered, can be operated wirelessly and which must include a handle so that it can easily be lifted._
 
