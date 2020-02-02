@@ -55,5 +55,5 @@
 |Battery-powered|
 |Have a handle|
 |Indicator to signify presence of obstacle|
-|Resemblance a reptile|
+|Resemblance to a reptile|
 
