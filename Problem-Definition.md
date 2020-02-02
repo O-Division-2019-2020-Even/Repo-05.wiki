@@ -32,7 +32,7 @@ _Lizards, snakes, spiders which live in arid sandy areas protect themselves from
 |1.|Semi-automated|
 |2.|Battery-powered & rechargeable|
 |3.|Include a handle|
-|4.|Wireless modus operandi|
+|4.|Indicator to signify presence of an obstacle|
 |5.|Should resemble a reptile|
 
 _Problem Definition v1.1: design a land-dwelling bot that is semi-automated, battery-powered, can be operated wirelessly and which must include a handle so that it can easily be lifted._
