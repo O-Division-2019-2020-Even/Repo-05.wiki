@@ -14,3 +14,14 @@
 
 ## 2.3 Function Clustering
 ![](https://github.com/O-Division-2019-2020-Even/Repo-05/blob/master/Function%20Clustering.jpeg?raw=true)
+
+### 2.3.1 Sub-system Identification
+
+1. Movement Unit
+2. Sensing Unit
+3. Indication Unit
+4. Concealing Unit
+
+## 2.4 Morphological Chart
+
+
