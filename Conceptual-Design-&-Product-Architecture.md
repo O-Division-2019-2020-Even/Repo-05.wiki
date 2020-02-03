@@ -28,12 +28,15 @@
 ## 2.5 Concept Generation
 
 ### 2.5.1 Concept 1
+![](https://github.com/O-Division-2019-2020-Even/Repo-05/blob/master/Concept%201.jpeg?raw=true)
 
 ### 2.5.2 Concept 2
+![](https://github.com/O-Division-2019-2020-Even/Repo-05/blob/master/Concept%202.jpeg?raw=true)
 
 ### 2.5.3 Concept 3
-
+![](https://github.com/O-Division-2019-2020-Even/Repo-05/blob/master/Concept%203.jpeg?raw=true)
 ### 2.5.4 Concept 4
+![](https://github.com/O-Division-2019-2020-Even/Repo-05/blob/master/Concept%204.jpeg?raw=true)
 
 ## 2.6 Concept Selection
 
@@ -82,3 +85,7 @@
 ||Indicator|0|Can indicate just as well as the datum concept.|
 ||Resemblance to a reptile|+|Will seem more like a reptile than datum concept.|
 
+### 2.6.4 Selected Design
+
+![](https://github.com/O-Division-2019-2020-Even/Repo-05/blob/master/Concept%203.jpeg?raw=true)
+> Concept 3
