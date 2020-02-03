@@ -43,17 +43,42 @@
 |------|----------|---------|
 |1.|Semi-automation|7|
 |2.|Battery-powered|6|
-|3.|Have a handle|7|
-|4.|Indicator to signify presence of obstacle|8|
-|5.|Resemblance a reptile|9|
+|3.|Indicator to signify presence of obstacle|8|
+|4.|Resemblance a reptile|9|
 
 ### 2.6.2 PUGH Chart
 
 |Objectives|Concept 1|Concept 2|Concept 3|Concept 4|
 |----------|---------|---------|---------|---------|
-|Semi-automation|
-|Battery-powered|
-|Have a handle|
-|Indicator to signify presence of obstacle|
-|Resemblance to a reptile|
+|Semi-automation|Datum|0|0|0|
+|Battery-powered|Datum|+|++|-|
+|Indicator to signify presence of obstacle|Datum|0|+|0|
+|Resemblance to a reptile|Datum|+|++|+|
+|+ Score|0|15|30|9|
+|- Score|0|0|0|-6|
+|Total|0|15|30|3|
+
+
+### 2.6.3 Justification
+
+|Concept No.|Objective|Score Given|Justification|
+|-----------|---------|-----------|-------------|
+|2.|Semi-automation|0|Would be just as semi-automated as the datum concept.|
+||Battery powered|+|A bigger battery could be fit due to the larger size.|
+||Indicator|0|Can indicate just as well as the datum concept.|
+||Resemblance to a reptile|+|Will seem more like a reptile than datum concept.|
+
+|Concept No.|Objective|Score Given|Justification|
+|-----------|---------|-----------|-------------|
+|3.|Semi-automation|0|Would be just as semi-automated as the datum concept.|
+||Battery powered|++|A bigger battery could be fit due to the larger size.|
+||Indicator|+|Can indicate better than the datum concept.|
+||Resemblance to a reptile|++|Will look the closest to a reptile out of all the concepts.|
+
+|Concept No.|Objective|Score Given|Justification|
+|-----------|---------|-----------|-------------|
+|4.|Semi-automation|0|Would be just as semi-automated as the datum concept.|
+||Battery powered|-|A smaller battery could be fit due to the smaller size.|
+||Indicator|0|Can indicate just as well as the datum concept.|
+||Resemblance to a reptile|+|Will seem more like a reptile than datum concept.|
 
