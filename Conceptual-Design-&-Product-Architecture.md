@@ -62,7 +62,7 @@
 |Total|0|15|30|3|
 
 
-### 2.6.3 Justification
+### 2.6.3  Justification
 
 |Concept No.|Objective|Score Given|Justification|
 |-----------|---------|-----------|-------------|
