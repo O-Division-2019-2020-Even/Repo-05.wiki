@@ -28,7 +28,11 @@
 ## 2.5 Concept Generation
 
 ### 2.5.1 Concept 1
-![](https://github.com/O-Division-2019-2020-Even/Repo-05/blob/master/Concept%201.jpeg?raw=true)
+![1](![e610a25b-b969-43f3-897e-1f9fee3596c3](https://user-images.githubusercontent.com/59927949/73870851-c6fa8580-4872-11ea-9e81-512adfd7c110.jpg))
+
+
+![](![e610a25b-b969-43f3-897e-1f9fee3596c3](https://user-images.githubusercontent.com/59927949/73870851-c6fa8580-4872-11ea-9e81-512adfd7c110.jpg))
+
 
 ### 2.5.2 Concept 2
 ![](https://github.com/O-Division-2019-2020-Even/Repo-05/blob/master/Concept%202.jpeg?raw=true)
