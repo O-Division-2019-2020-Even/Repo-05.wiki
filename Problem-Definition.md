@@ -53,5 +53,6 @@ _Problem Definition v1.2: Design a land-dwelling bot that is semi-automated, bat
 |2.|Be able to conceal itself in sand|
 |3.|Be able to detect obstacles|
 
-_Problem Definition v1.3: Design a land-dwelling bot that is able to tread through sand, and upon detection of an obstacle, it must stop all movement. It must be semi-automated and battery-powered. It should include a handle so that it can easily be lifted and it should be able to be operated wirelessly. The bot should neither weigh more than 2 kgs, nor be more than 50 cm in length. The total cost required to make the said bot must not exceed ₹3000.Resemblance to any reptile is inconsequential._
+_Problem Definition v1.3: Design a semi-automatic, portable system which is able to dwell/tread through sand, and resemble a reptile. The system should be able to detect obstacles and act accordingly. The system should not be heavier than 2 kgs, and it should be about 30 cm long. The budget shouldn't exceed Rupees 3000._
+
 
