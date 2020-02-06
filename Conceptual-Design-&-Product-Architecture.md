@@ -31,12 +31,12 @@
 ![](https://github.com/O-Division-2019-2020-Even/Repo-05/blob/master/concept1.1.jpg)
 
 ### 2.5.2 Concept 2
-![](https://github.com/O-Division-2019-2020-Even/Repo-05/blob/master/Concept%202.jpeg?raw=true)
+![](https://github.com/O-Division-2019-2020-Even/Repo-05/blob/master/concept%203.jpg)
 
 ### 2.5.3 Concept 3
 ![](https://github.com/O-Division-2019-2020-Even/Repo-05/blob/master/concept1.2.jpg)
 ### 2.5.4 Concept 4
-![](https://github.com/O-Division-2019-2020-Even/Repo-05/blob/master/Concept%204.jpeg?raw=true)
+
 
 ## 2.6 Concept Selection
 
