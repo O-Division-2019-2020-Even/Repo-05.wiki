@@ -36,8 +36,8 @@
 ### 2.5.3 Concept 3
 ![](https://github.com/O-Division-2019-2020-Even/Repo-05/blob/master/concept1.2.jpg)
 ### 2.5.4 Concept 4
-![concept 4](https://github.com/O-Division-2019-2020-Even/Repo-05/commit/73ca4c28bcdf98aac85b0ee2870f1d7938d1c265?diff=split#diff-09fd721353f40cbc1bfe48e0bea3a6b4)
 
+![IMG_20200210_222129](https://user-images.githubusercontent.com/59943303/74207152-6620e200-4ca4-11ea-91ad-c3d333e0cf5b.JPG)
 ## 2.6 Concept Selection
 
 ### 2.6.1 Weightage to Objectives
