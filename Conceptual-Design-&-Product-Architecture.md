@@ -31,7 +31,8 @@
 ![](https://github.com/O-Division-2019-2020-Even/Repo-05/blob/master/concept1.1.jpg)
 
 ### 2.5.2 Concept 2
-![](https://github.com/O-Division-2019-2020-Even/Repo-05/blob/master/concept%203.jpg)
+![Screenshot_20200211_080337](https://user-images.githubusercontent.com/59943303/74207301-0a0a8d80-4ca5-11ea-8eab-2c4f9069f6de.JPG)
+
 
 ### 2.5.3 Concept 3
 ![](https://github.com/O-Division-2019-2020-Even/Repo-05/blob/master/concept1.2.jpg)
