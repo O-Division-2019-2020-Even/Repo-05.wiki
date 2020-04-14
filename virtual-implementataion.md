@@ -36,12 +36,22 @@
 | Part Name|Material used |Specification of part|Quantity required|Fabrication process |
 |----------|-------------------------------------------|----------------------|----------------|--------------------|
 |Dc geared motor|-|12v,60 rpm|6|-|
-|chassis|foam sheet|18cm*12cm*8cm|1|shaping|
-|housing microcontroller| acrylic sheet|18cm*12cm*8cm|1|laser cuting|
+|chassis|foam sheet|18cm * 12cm * 8cm|1|shaping|
+|housing microcontroller| acrylic sheet|18cm * 12cm * 8cm|1|laser cuting|
 |ultra sonic sensor|-|-|1|-|
 |c-shaped legged arm|acrylic sheet|7cm radius|6|laser cutting|
-|relay module|-|2-channel|-|-|
+|relay module|-|2-channel relay module|3|-|
 |shaft|nylon rod|cylindrical shaped|6|lathe maching|
+|nuts and bolts|metal|-|26|fixing pupose|
+|microcontroller|-|arduino megha 2560|1|-|
+|breadboard|-|440pts|1|-|
+|jumper wires|-|male to male and female to male wires|10 each|-|
+|Screw terminal |-|-|1|-|
+|resistors|-|1 to 200ohms|30|-|
+|L clamps|metals|-|24|attaching purpose|
+|motor clamps|metals|-|6|attaching of motors|
+
+
 
 
 
