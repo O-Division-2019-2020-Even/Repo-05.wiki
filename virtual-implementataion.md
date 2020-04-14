@@ -26,4 +26,23 @@
 ## subsystem 3: indicating unit
 
 ![leds](https://user-images.githubusercontent.com/59927949/79258092-41193d00-7ea8-11ea-819f-f955d87aa7e6.PNG)
+#  Flow chart
+## Subsystem 1: Movement unit
+
+## subsystem 2: sensing unit
+
+# Bill of materials
+##  subsystem 1: Movement unit
+| Part Name|Material used |Specification of part|Quantity required|Fabrication process |
+|----------|-------------------------------------------|----------------------|----------------|--------------------|
+|Dc geared motor|-|12v,60 rpm|6|-|
+|chassis|foam sheet|18cm*12cm*8cm|1|shaping|
+|housing microcontroller| acrylic sheet|18cm*12cm*8cm|1|laser cuting|
+|ultra sonic sensor|-|-|1|-|
+|c-shaped legged arm|acrylic sheet|7cm radius|6|laser cutting|
+|relay module|-|2-channel|-|-|
+|shaft|nylon rod|cylindrical shaped|6|lathe maching|
+
+
+
 
