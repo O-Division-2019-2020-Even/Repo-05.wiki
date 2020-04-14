@@ -1,1 +1,29 @@
-# virtual implementation
+# virtual implementation..
+# 1. 3D modelling
+
+## * subsystem 1: Movement unit
+
+![cshape](https://user-images.githubusercontent.com/59927949/79254835-f3e69c80-7ea2-11ea-9562-15e6b50191f8.PNG)
+
+## * subsystem 2: sensing unit 
+
+ ![indicate](https://user-images.githubusercontent.com/59927949/79254065-ccdb9b00-7ea1-11ea-9f8e-0e6b3ba1fe00.PNG)
+
+
+## * Assembly of subsytems
+
+
+![assembly](https://user-images.githubusercontent.com/59927949/79255631-378dd600-7ea4-11ea-8c65-5b8630f99d46.PNG)
+
+# 2. Electronic circuit diagrams 
+
+## subsyatem 1: Movement unit
+
+![dcmotor](https://user-images.githubusercontent.com/59927949/79257284-0b278900-7ea7-11ea-9158-8ad96c78abb6.png)
+## subsystem 2: sensing unit 
+![ultrasonic](https://user-images.githubusercontent.com/59927949/79257650-90ab3900-7ea7-11ea-9429-5166cd847c8a.PNG)
+
+## subsystem 3: indicating unit
+
+![leds](https://user-images.githubusercontent.com/59927949/79258092-41193d00-7ea8-11ea-819f-f955d87aa7e6.PNG)
+
