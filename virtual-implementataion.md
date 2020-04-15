@@ -28,7 +28,7 @@
 ![leds](https://user-images.githubusercontent.com/59927949/79258092-41193d00-7ea8-11ea-819f-f955d87aa7e6.PNG)
 #  Flow chart
 ## Subsystem 1: Movement unit
-
+![flowchart_3](https://user-images.githubusercontent.com/59943303/79318746-01446b00-7f25-11ea-9b9c-176d6a37f953.PNG)
 ## subsystem 2: sensing unit
 
 # Bill of materials
