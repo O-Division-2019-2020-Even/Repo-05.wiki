@@ -6,7 +6,7 @@
 ![cshape](https://user-images.githubusercontent.com/59927949/79254835-f3e69c80-7ea2-11ea-9562-15e6b50191f8.PNG)
 
 ## * subsystem 2: sensing unit 
-
+![obstacle_detction_flowchart](https://user-images.githubusercontent.com/59943303/79318969-584a4000-7f25-11ea-8726-ef46bae649ca.PNG)
  ![indicate](https://user-images.githubusercontent.com/59927949/79254065-ccdb9b00-7ea1-11ea-9f8e-0e6b3ba1fe00.PNG)
 
 
