@@ -34,5 +34,5 @@ delay(1000);
 }
 
 ## Explanation:
- When the obstacle is detected, LED lights glow.LED is connected to digital output 2.
+ When the obstacle is detected, LED lights glow.From the code LED is connected to digital output 2 in arduino. Mainly Ultrasonic sensor is used to detect the obstacle,where as LED indicates the presence of obstacle.
 ## Circuit diagram
