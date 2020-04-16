@@ -18,5 +18,6 @@ digitalWrite(13,LOW);
 delay(1000);
 }
 
-## Explanation:### When the obstacle is detected , led lights glow.
+## Explanation:
+ When the obstacle is detected , led lights glow.
 ## Circuit diagram
