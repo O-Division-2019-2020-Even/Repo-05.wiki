@@ -34,5 +34,5 @@ delay(1000);
 }
 
 ## Explanation:
- When the obstacle is detected , led lights glow.
+ When the obstacle is detected, LED lights glow.LED is connected to digital output 2.
 ## Circuit diagram
