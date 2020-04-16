@@ -30,8 +30,11 @@
 ## subsystem 1: Movement unit
 ![flowchart_3](https://user-images.githubusercontent.com/59943303/79318746-01446b00-7f25-11ea-9b9c-176d6a37f953.PNG)
 ## subsystem 2: sensing unit
+
 ![obstacle_detction_flowchart](https://user-images.githubusercontent.com/59943303/79318969-584a4000-7f25-11ea-8726-ef46bae649ca.PNG)
-![flowchart](https://user-images.githubusercontent.com/59943303/79319113-892a7500-7f25-11ea-80a4-978768170329.PNG)
+## Overall Flowchart:
+![flowchart](https://user-images.githubusercontent.com/59927949/79450809-11cb1300-8003-11ea-8b82-c3b90b63c07c.PNG)
+
 # Bill of materials
 ##  subsystem 1: Movement unit
 | Part Name|Material used |Specification of part|Quantity required|Fabrication process |
@@ -52,6 +55,17 @@
 |L clamps|metals|-|24|attaching purpose|
 |motor clamps|metals|-|6|attaching of motors|
 
+## Motor Sizing
+### For the application of Land Dwelling Bot.We need 6 DC motors where in 3 DC motors run at a paticular time other three DC motor are stationary .
+### Torque required for three DC motor is given by:
+## torque=(mgD)/2
+### 'm' is the total mass of the Bot=2.8 kg
+### 'g' isthe acceleration due to gravity=10 metre per seconds square
+###  'D' is the diametre of the DC motor=0.05 m
+###  Load Torque is given by  =(2.8 * 10 * 0.05)/2=0.7
+### BY using the chart of DC geared motor specification 
+### Rate of Torque at 12v for 0.7 Torque load is given by= Rate RPM at 12 v is 200 rpm
+###  As when 200 rpm into 3 we  approximate rmp for each DC motor as 60 rpm.
 
 
 
