@@ -26,7 +26,7 @@ pinMode(led, OUTPUT);
 
 void loop()
 
-{ long duration, distance;
+{ long duration, distance;/*initialisation*/
 
 digitalWrite(trigPin, LOW);
 
@@ -49,7 +49,7 @@ if (distance < 20) /* distance measurement should be less the 20 cm */
 }
 
 else {
-
+/* obstacle detection takes place so the bot stops */
 digitalWrite(led,LOW);
 
 }
@@ -61,4 +61,4 @@ Serial.println(" cm");
 delay(500);
 }
 ## explanation:
-### As ultrasonic sensors which can measure the distace up to 2cm to 2 metre .As there  are 3 pins available vcc,GND,SIG.The signal pin bi-directionalpin configuration as trigger and echo.Trigger pin is used to trigger the ultarasonic  sound pulse when the refected signal is received .The length of the pulse is proportional to the time took for thetransmitted signals to be detected.
+### As ultrasonic sensors which can measure the distance up to 2cm to 2 metre. As there  are 3 pins available vcc,GND,SIG.The signal pin bi-directional pin configuration as trigger and echo.Trigger pin is used to trigger the ultarasonic  sound pulse when the reflect signal is received .The length of the pulse is proportional to the time took for the transmitted signals to be detected.
