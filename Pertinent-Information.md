@@ -14,8 +14,9 @@
 
 ### A major goal in this field is in developing capabilities for robots to autonomously decide how, when, and where to move. However, coordinating numerous robot joints for even simple matters, like negotiating stairs, is difficult. Autonomous robot locomotion is a major technological obstacle for many areas of robotics.
 
-#*  Required Components 
+# List of required Components :
 ***
+
 |Sl.No.|Components or Parts used|Mechanism/working Principle Identified|Links|
 |------|------------------------|---------------------------------------|-----|
 |1.|Electronics/ Mechanical|     |
@@ -41,7 +42,7 @@
 ## 5. Ir sensor
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS98Q8NBf5_ageLKeGE1iW36BfBNpRqFfp1AEDq7KAidKxpLcSm&s)
 
-# solutions available for the given  need statement 
+# Solutions available for the given  need statement 
 ***
 
 ## Sticky bot
