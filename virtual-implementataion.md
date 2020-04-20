@@ -68,6 +68,6 @@
 ###  As when 200 rpm is dividede into 3 DC motors then approximate rpm for each DC motor = 60 rpm.
 
 # 3D Modelling Link.
-https://github.com/O-Division-2019-2020-Even/Repo-05/blob/master/flowchart.PNG
+https://github.com/O-Division-2019-2020-Even/Repo-05/blob/master/770630e8-28ee-4690-b121-24db9337618c.jpg
 
 
