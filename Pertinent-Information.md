@@ -6,8 +6,8 @@
 
 ### Lizards,snake,spiders which live in arid sandy areas protect themselves from predators by digging themselves in sand.A insect and reptile museum whises to mimic this action through a robot.
 
-![](https://c402277.ssl.cf1.rackcdn.com/photos/1579/images/hero_full/HI_115201.jpg?1345598092)
-# Introduction
+![terradynamic](https://user-images.githubusercontent.com/59927949/79765843-c9825c80-8344-11ea-9078-56ad7ce4183c.jpg)
+
 ***
 
 ### Robot locomotion is the collective name for the various methods that robots use to transport themselves from place to place.Wheeled robots are typically quite energy efficient and simple to control for example traversing rough terrain and sandy ares.Furthermore, studying about insect-like robots may beneficially impact on biomechanics.
@@ -46,15 +46,21 @@
 ***
 
 ## Sticky bot
+***
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/f/fa/Stickybot.jpg/450px-Stickybot.jpg)
 ### Stickybot is an embodiment of our hypotheses about the requirements for mobility on vertical surfaces using dry adhesion. The main point is that we need controllable adhesion. 
 
 ## Hexapedal Bot
+***
+
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Rhex.jpg/450px-Rhex.jpg) 
-###  characteristics of cockroaches   team, including the speed and stability with which they can negotiate rough terrain.“They run over obstacles without slowing down knocked off course, and they do this mainlyby virtue “It’s hard to damage a cockroach.”  a robot from the Sprawl family. Accurate sensors toachieve rapid locomotion. In contrast, Sprawl robot on a tuned, resonant mechanical system.”The system’s six legs move in an alternating-tripod gait in a “sprawled” design that mimics the cockroach’s biological structure and both supportsthe robot and allows it to move fast.
+###  The characteristics of  Hexapedal Bot  team, including the speed and stability with which they can negotiate rough terrain.“They run over obstacles without slowing down knocked off course, and they do this mainlyby virtue “It’s hard to damage a cockroach.”  a robot from the Sprawl family. Accurate sensors toachieve rapid locomotion. In contrast, Sprawl robot on a tuned, resonant mechanical system.”The system’s six legs move in an alternating-tripod gait in a “sprawled” design that mimics the cockroach’s biological structure and both supportsthe robot and allows it to move fast.
 
 ## Bee bot
+
+***
+
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLt7FNY0PlTaR1a3SP3Ilc__WxqVQpnfknOEa2fhfpT0rvTaSn7g&s)
 
-## Tabbot
-![](http://csnblog.specs-lab.com/wp-content/uploads/2016/01/spider-inspired-robot-300x232.png)
+### The Bee Bots are diminutive robots about as tall as Tails at average, though their size vary. As indicated by their template, they resemble mechanical bees. They have a grey thorax with a cyan-glowing engine attached on each side by a short wing, a black and yellow-striped abdomen, a red stinger with a cyan tip, and two sets of transparent pink wings on their back. 
+
