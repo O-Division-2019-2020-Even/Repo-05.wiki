@@ -67,7 +67,7 @@
 ### Rate of Torque at 12v for 0.7 Torque load is given by= Rate RPM at 12 v is 200 rpm
 ###  As when 200 rpm is dividede into 3 DC motors then approximate rpm for each DC motor = 60 rpm.
 
-
-
+# 3D Modelling Link.
+https://github.com/O-Division-2019-2020-Even/Repo-05/blob/master/flowchart.PNG
 
 
