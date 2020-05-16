@@ -40,7 +40,7 @@
 | Part Name|Material used |Specification of part|Quantity required|Fabrication process |
 |----------|-------------------------------------------|----------------------|----------------|--------------------|
 |Dc geared motor|-|12v,60 rpm|6|-|
-|chassis|foam sheet|18cm * 12cm * 8cm|1|shaping|
+|Chassis|foam sheet|18cm * 12cm * 8cm|1|shaping|
 |housing microcontroller| acrylic sheet|18cm * 12cm * 8cm|1|laser cuting|
 |ultra sonic sensor|-|-|1|-|
 |c-shaped legged arm|acrylic sheet|7cm radius|6|laser cutting|
