@@ -11,9 +11,9 @@
 
 
 ## * Assembly of subsytems
+![finalllyyyassemblyyy](https://user-images.githubusercontent.com/59927949/82594482-cbe50a00-9bc1-11ea-8978-b77ad6b6d38b.PNG)
 
 
-![assembly](https://user-images.githubusercontent.com/59927949/79255631-378dd600-7ea4-11ea-8c65-5b8630f99d46.PNG)
 
 # 2. Electronic circuit diagrams 
 
