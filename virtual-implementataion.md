@@ -41,8 +41,8 @@
 |----------|-------------------------------------------|----------------------|----------------|--------------------|
 |Dc geared motor|-|12v,60 rpm|6|-|
 |Chassis|foam sheet|26cm * 20cm * 8cm|1|shaping|
-|Housing microcontroller| acrylic sheet|26cm * 5cm * 8cm|1|laser cuting|
-|  |acrylic sheet|18cm* 5cm* 8cm|1||
+|Housing microcontroller| acrylic sheet|26cm * 5cm * 8cm|2|laser cuting|
+|  |acrylic sheet|18cm* 5cm* 8cm|2||
 |Ultra sonic sensor|-|-|1|-|
 |C-shaped legged arm|acrylic sheet|7cm radius|6|laser cutting|
 |Relay module|-|2-channel relay module|3|-|
@@ -60,10 +60,10 @@
 ### Torque required for three DC motor is given by:
 ## torque=(mgD)/2
 ### 'm' is the total mass of the Bot=2.8 kg
-### 'g' isthe acceleration due to gravity=10 metre per seconds square
-###  'D' is the diametre of the DC motor=0.05 m
+### 'g' is the acceleration due to gravity=10 metre per seconds square
+###  'D' is the diameter of the DC motor=0.05 m
 ###  Load Torque is given by  =(2.8 * 10 * 0.05)/2=0.7
-### BY using the chart of DC geared motor specification 
+### By using the chart of DC geared motor specification 
 ### Rate of Torque at 12v for 0.7 Torque load is given by= Rate RPM at 12 v is 200 rpm
 ###  As when 200 rpm is dividede into 3 DC motors then approximate rpm for each DC motor = 60 rpm.
 
