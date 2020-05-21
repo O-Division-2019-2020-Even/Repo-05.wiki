@@ -40,20 +40,20 @@
 | Part Name|Material used |Specification of part|Quantity required|Fabrication process |
 |----------|-------------------------------------------|----------------------|----------------|--------------------|
 |Dc geared motor|-|12v,60 rpm|6|-|
-|Chassis|foam sheet|18cm * 12cm * 8cm|1|shaping|
-|housing microcontroller| acrylic sheet|18cm * 12cm * 8cm|1|laser cuting|
-|ultra sonic sensor|-|-|1|-|
-|c-shaped legged arm|acrylic sheet|7cm radius|6|laser cutting|
-|relay module|-|2-channel relay module|3|-|
-|shaft|nylon rod|cylindrical shaped|6|lathe maching|
-|nuts and bolts|metal|-|26|fixing pupose|
-|microcontroller|-|arduino megha 2560|1|-|
-|breadboard|-|440pts|1|-|
-|jumper wires|-|male to male and female to male wires|10 each|-|
+|Chassis|foam sheet|26cm * 20cm * 8cm|1|shaping|
+|Housing microcontroller| acrylic sheet|26cm * 5cm * 8cm|1|laser cuting|
+|  |acrylic sheet|18cm* 5cm* 8cm|1||
+|Ultra sonic sensor|-|-|1|-|
+|C-shaped legged arm|acrylic sheet|7cm radius|6|laser cutting|
+|Relay module|-|2-channel relay module|3|-|
+|Shaft|nylon rod|cylindrical shaped|6|lathe maching|
+|Nuts and bolts|metal|-|26|fixing pupose|
+|Microcontroller|-|arduino megha 2560|1|-|
+|Breadboard|-|440pts|1|-|
+|Jumper wires|-|male to male and female to male wires|10 each|-|
 |Screw terminal |-|-|1|-|
-|resistors|-|1 to 200ohms|30|-|
 |L clamps|metals|-|24|attaching purpose|
-|motor clamps|metals|-|6|attaching of motors|
+|Motor clamps|metals|-|6|attaching of motors|
 
 ## Motor Sizing
 ### For the application of Land Dwelling Bot.We need 6 DC motors where in 3 DC motors run at a paticular time other three DC motor are stationary .
