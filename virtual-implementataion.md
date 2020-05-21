@@ -32,8 +32,7 @@
 ## subsystem 2: sensing unit
 
 ![obstacle_detction_flowchart](https://user-images.githubusercontent.com/59943303/79318969-584a4000-7f25-11ea-8726-ef46bae649ca.PNG)
-## Overall Flowchart:
-![flowchart](https://user-images.githubusercontent.com/59927949/79450809-11cb1300-8003-11ea-8b82-c3b90b63c07c.PNG)
+## Overall flowchart 
 ![Finalised_flowchart](https://user-images.githubusercontent.com/59943303/82561076-5ad92e80-9b90-11ea-960b-8f037b96117a.PNG)
 
 # Bill of materials
